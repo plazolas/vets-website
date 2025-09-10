@@ -21,7 +21,7 @@
 
 ## What is this?
 
-This is the front end repository for VA.gov. It contains application code used across the site.
+This is the front end repository for VA.gov. It contains application code used across the site and some updates by DevOz Engineering.
 
 There are several repositories that contain the code and content used to build VA.gov. If you're looking to get started running VA.gov locally, you should read the [Getting Started](https://depo-platform-documentation.scrollhelp.site/developer-docs/Setting-up-your-local-frontend-environment.1844215878.html) documentation.
 
